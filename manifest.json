@@ -1,0 +1,29 @@
+{
+  "name": "Statistical Inference & Confidence Studio",
+  "short_name": "Stat Studio",
+  "description": "Statistical Inference & Confidence Studio — Horus University – Egypt · Faculty of Artificial Intelligence · Dr. Mohamed Ebrahim Sobh",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03060f",
+  "theme_color": "#070d1d",
+  "categories": [
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
